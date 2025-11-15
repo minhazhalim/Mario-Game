@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width,initial-scale=1.0">
+     <title>Mario Game</title>
+     <link rel="stylesheet" href="style.css">
+     <script src="script.js" defer></script>
+</head>
+<body>
+     <h1>🍄 Simple Mario Game 🍄</h1>
+     <div class="game-container">
+          <div class="userInterface">
+               <p>Score: <span id="score">0</span></p>
+               <p>Levels: <span id="level">1</span></p>
+               <p>Lives: <span id="lives">3</span></p>
+          </div>
+          <div id="game-area"><div id="mario"></div></div>
+          <div class="controls">
+               <p>controls:</p>
+               <p>arrow keys: move left/right</p>
+               <p>down arrow: enter pipe (when on top of it)</p>
+          </div>
+     </div>
+     <div id="game-over">
+          <h2 id="game-over-title">game over</h2>
+          <p>score:<span id="final-score">0</span></p>
+          <button id="restart-button">play again</button>
+     </div>
+</body>
+</html>
